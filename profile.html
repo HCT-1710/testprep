@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- [UPDATED] Ẩn trang tới khi xác thực xong -->
+<body style="visibility:hidden" data-scripts="">
+    <div class="app-shell">
+        <div class="page-dashboard">
+
+            <!-- ============ HEADER ============ -->
+            <header class="dash-header">
+                <div class="header-inner">
+                    <a class="header-brand" href="index.html">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-book" style="color:#ffffff;"></i>
+                        </div>
+                        <div class="header-brand-name">Test<span>Prep</span></div>
+                    </a>
+
+                    <nav class="course-tabs">
+                        <a href="index.html" class="course-tab-label tab-sat-label is-active ">📝 SAT Prep</a>
+                        <a href="ielts.html" class="course-tab-label tab-ielts-label  ">🌐 IELTS Prep</a>
+                    </nav>
+
+                    <div class="header-right">
+                        <div class="lang-wrapper">
+                            <div class="lang-toggle-label">
+                                <span class="lang-icon"><i class="fa-solid fa-language"></i></span> EN / VI
+                            </div>
+                            <div class="lang-dropdown">
+                                <a href="index.html" class="lang-option active">🇺🇸 English</a>
+                                <a href="#" class="lang-option">🇻🇳 Tiếng Việt</a>
+                            </div>
+                        </div>
+
+                        <div class="notif-btn">
+                            <div class="notif-dot"></div>
+                            <i class="fa-solid fa-bell" style="color:#0f172a;"></i>
+                        </div>
+
+                        <div class="user-menu">
+                            <div class="user-avatar">HCT</div>
+                            <div class="avatar-content">
+                                <a href="profile.html"><i class="fa-regular fa-user" style="margin-right:8px;"></i>Profile</a>
+                                <a href="settings.html"><i class="fa-solid fa-gear" style="margin-right:8px;"></i>Settings</a>
+                                <a href="my-courses.html"><i class="fa-solid fa-graduation-cap" style="margin-right:8px;"></i>My Courses</a>
+                                <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket" style="margin-right:8px;"></i>Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- ============ MAIN ============ -->
+            <main class="dash-main">
+
+                <div class="page-header-block">
+                    <h2 class="page-heading">My Profile</h2>
+                    <p class="page-subheading">Manage your personal information and account details</p>
+                </div>
+
+                <div class="profile-layout">
+
+                    <!-- LEFT: profile summary card -->
+                    <div class="profile-card-side">
+                        <div class="profile-avatar-lg">HCT</div>
+                        <div class="profile-name">Hoàng Chí Thành</div>
+                        <div class="profile-email">chithanh@example.com</div>
+
+                        <a href="#" class="btn-outline" style="width:100%; margin-bottom:18px;">
+                            <i class="fa-solid fa-camera"></i> Change Photo
+                        </a>
+
+                        <div class="profile-meta-row">
+                            <span>Member since</span>
+                            <span>Jan 2026</span>
+                        </div>
+                        <div class="profile-meta-row">
+                            <span>Plan</span>
+                            <span>Premium</span>
+                        </div>
+                        <div class="profile-meta-row">
+                            <span>Tests Done</span>
+                            <span>24</span>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: editable form -->
+                    <div>
+                        <div class="page-section">
+                            <h3 class="section-title" style="font-size:18px; margin-bottom:18px;">Personal Information</h3>
+
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="p-fname">First Name</label>
+                                    <input class="form-input" type="text" id="p-fname" value="Chí Thành">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="p-lname">Last Name</label>
+                                    <input class="form-input" type="text" id="p-lname" value="Hoàng">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="p-email">Email Address</label>
+                                <input class="form-input" type="email" id="p-email" value="chithanh@example.com">
+                            </div>
+
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="p-phone">Phone Number</label>
+                                    <input class="form-input" type="tel" id="p-phone" placeholder="+84 90 123 4567">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="p-dob">Date of Birth</label>
+                                    <input class="form-input" type="text" id="p-dob" placeholder="DD / MM / YYYY">
+                                </div>
+                            </div>
+
+                            <div class="form-group" style="margin-bottom:8px;">
+                                <label class="form-label" for="p-target">Target Exam Goal</label>
+                                <input class="form-input" type="text" id="p-target" value="SAT 1550+ · IELTS Band 8.0">
+                            </div>
+
+                            <div class="form-actions">
+                                <a href="profile.html" class="btn-primary btn-teal" style="width:auto; padding:11px 26px; margin-bottom:0;">
+                                    <i class="fa-solid fa-check"></i> Save Changes
+                                </a>
+                                <a href="profile.html" class="btn-outline">Cancel</a>
+                            </div>
+                        </div>
+
+                        <div class="page-section">
+                            <h3 class="section-title" style="font-size:18px; margin-bottom:18px;">Change Password</h3>
+
+                            <div class="form-group">
+                                <label class="form-label" for="p-cur-pass">Current Password</label>
+                                <input class="form-input" type="password" id="p-cur-pass" placeholder="Enter current password">
+                            </div>
+
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="p-new-pass">New Password</label>
+                                    <input class="form-input" type="password" id="p-new-pass" placeholder="Min. 8 characters">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="p-confirm-pass">Confirm New Password</label>
+                                    <input class="form-input" type="password" id="p-confirm-pass" placeholder="Repeat new password">
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <a href="profile.html" class="btn-primary btn-teal" style="width:auto; padding:11px 26px; margin-bottom:0;">
+                                    <i class="fa-solid fa-lock"></i> Update Password
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+
+            <footer class="dash-footer">
+                © 2026 <strong>TestPrep</strong> · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Help Center</a> · Made with ❤️ for SAT & IELTS learners
+            </footer>
+
+        </div>
+    </div>
+<script type="module" src="firebase-config.js"></script>
+</body>
+
+</html>

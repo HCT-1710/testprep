@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="app-shell">
+        <div class="page page-login">
+            <div class="auth-card">
+                <div class="auth-brand">
+                    <div class="brand-icon">
+                        <i class="fa-solid fa-book" style="color: rgb(250, 0, 0);"></i>
+                    </div>
+                    <div class="brand-name">Test<span>Prep</span></div>
+                </div>
+
+                <h1 class="auth-heading">Welcome back</h1>
+                <p class="auth-sub">Sign in to continue your exam preparation</p>
+                <div class="social-row">
+                    <!-- [UPDATED] Chỉ giữ Google -->
+                    <div class="social-btn" id="google-btn" role="button" tabindex="0"><i class="fa-brands fa-google"></i> Google</div>
+                </div>
+
+                <div class="divider">or continue with email</div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label class="form-label" for="login-email">Email Address</label>
+                    <input class="form-input" type="email" id="login-email" placeholder="you@example.com" autocomplete="email">
+                </div>
+
+                <!-- Password with show/hide -->
+                <div class="form-group">
+                    <label class="form-label" for="login-password">Password</label>
+                    <div class="pwd-wrapper">
+                        <input class="form-input" type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password">
+                        <span class="pwd-toggle-label" role="button" tabindex="0" title="Toggle password visibility" aria-label="Toggle password visibility">
+                            <i class="fa-regular fa-eye" style="color: rgb(0, 0, 0);"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Forgot password -->
+                <div class="forgot-row">
+                    <span class="link-text" id="forgot-btn">Forgot password?</span>
+                </div>
+
+                <!-- Login CTA -->
+                <!-- [UPDATED] Nút đăng nhập thật -->
+                <button type="button" class="btn-primary" id="login-btn" style="border:none;width:100%;">
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i> Sign In to TestPrep
+                </button>
+
+                <!-- Sign up link -->
+                <div class="auth-footer">
+                    Don't have an account?
+                    <a class="link-label" href="register.html">
+                        Create free account →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+<script type="module" src="login.js"></script>
+</body>
+
+</html>

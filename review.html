@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — Test Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- [UPDATED] Ẩn trang tới khi xác thực xong -->
+<body style="visibility:hidden" data-scripts="sat-questions-data.js,sat-dashboard.js,test-data.js,review.js">
+    <div class="app-shell">
+        <div class="page-dashboard">
+
+            <!-- ============ HEADER ============ -->
+            <header class="dash-header">
+                <div class="header-inner">
+                    <a class="header-brand" href="index.html">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-book" style="color:#ffffff;"></i>
+                        </div>
+                        <div class="header-brand-name">Test<span>Prep</span></div>
+                    </a>
+
+                    <nav class="course-tabs">
+                        <a href="index.html" class="course-tab-label tab-sat-label is-active">📝 SAT Prep</a>
+                        <a href="ielts.html" class="course-tab-label tab-ielts-label">🌐 IELTS Prep</a>
+                    </nav>
+
+                    <div class="header-right">
+                        <div class="user-menu">
+                            <div class="user-avatar">HCT</div>
+                            <div class="avatar-content">
+                                <a href="profile.html"><i class="fa-regular fa-user" style="margin-right:8px;"></i>Profile</a>
+                                <a href="settings.html"><i class="fa-solid fa-gear" style="margin-right:8px;"></i>Settings</a>
+                                <a href="my-courses.html"><i class="fa-solid fa-graduation-cap" style="margin-right:8px;"></i>My Courses</a>
+                                <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket" style="margin-right:8px;"></i>Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="review-main">
+
+                <div class="score-summary">
+                    <div>
+                        <div class="score-summary-title" id="reviewTestTitle">Test Review</div>
+                        <div class="score-summary-sub" id="reviewCompletedAt">—</div>
+                    </div>
+                    <div class="score-stats">
+                        <div class="score-stat">
+                            <div class="score-stat-num" id="scoreCorrect">0/0</div>
+                            <div class="score-stat-label">Correct</div>
+                        </div>
+                        <div class="score-stat">
+                            <div class="score-stat-num" id="scorePercent">0%</div>
+                            <div class="score-stat-label">Score</div>
+                        </div>
+                        <div class="score-stat">
+                            <div class="score-stat-num" id="scoreTime">—</div>
+                            <div class="score-stat-label">Time Taken</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-actions">
+                    <a href="index.html" class="btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+                    <a href="#" class="btn-card btn-start" id="retakeBtn"><i class="fa-solid fa-rotate-right"></i> Retake Test</a>
+                </div>
+
+                <div class="section-head">
+                    <h3 class="section-title">Answer Review</h3>
+                    <span class="section-count" id="reviewCount">0 questions</span>
+                </div>
+
+                <div class="review-list" id="reviewList"></div>
+
+            </main>
+
+            <footer class="dash-footer">
+                © 2026 <strong>TestPrep</strong> · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Help Center</a> · Made with ❤️ for SAT & IELTS learners
+            </footer>
+
+        </div>
+    </div>
+<script type="module" src="firebase-config.js"></script>
+</body>
+
+</html>

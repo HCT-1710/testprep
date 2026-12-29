@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — SAT Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- [UPDATED] Ẩn trang tới khi xác thực xong -->
+<body style="visibility:hidden" data-scripts="sat-questions-data.js,sat-dashboard.js,test-data.js">
+    <div class="app-shell">
+        <div class="page-dashboard">
+
+            <!-- ============ HEADER ============ -->
+            <header class="dash-header">
+                <div class="header-inner">
+                    <a class="header-brand" href="index.html">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-book" style="color:#ffffff;"></i>
+                        </div>
+                        <div class="header-brand-name">Test<span>Prep</span></div>
+                    </a>
+
+                    <nav class="course-tabs">
+                        <a href="index.html" class="course-tab-label tab-sat-label is-active">📝 SAT Prep</a>
+                        <a href="ielts.html" class="course-tab-label tab-ielts-label">🌐 IELTS Prep</a>
+                    </nav>
+
+                    <div class="header-right">
+                        <div class="lang-wrapper">
+                            <div class="lang-toggle-label">
+                                <span class="lang-icon"><i class="fa-solid fa-language"></i></span> EN / VI
+                            </div>
+                            <div class="lang-dropdown">
+                                <a href="index.html" class="lang-option active">🇺🇸 English</a>
+                                <a href="#" class="lang-option">🇻🇳 Tiếng Việt</a>
+                            </div>
+                        </div>
+
+                        <div class="notif-btn">
+                            <div class="notif-dot"></div>
+                            <i class="fa-solid fa-bell" style="color:#0f172a;"></i>
+                        </div>
+
+                        <div class="user-menu">
+                            <div class="user-avatar">HCT</div>
+                            <div class="avatar-content">
+                                <a href="profile.html"><i class="fa-regular fa-user" style="margin-right:8px;"></i>Profile</a>
+                                <a href="settings.html"><i class="fa-solid fa-gear" style="margin-right:8px;"></i>Settings</a>
+                                <a href="my-courses.html"><i class="fa-solid fa-graduation-cap" style="margin-right:8px;"></i>My Courses</a>
+                                <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket" style="margin-right:8px;"></i>Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- ============ MAIN ============ -->
+            <main class="dash-main">
+
+                <div class="dash-hero">
+                    <div class="hero-text">
+                        <div class="hero-greeting">🎯 Hello, Chí Thành</div>
+                        <h2 class="hero-title">Ready to conquer<br>your <em>target score?</em></h2>
+                        <p class="hero-desc">You've completed 6 practice tests this week. Keep the momentum — your next milestone is close!</p>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-pill">
+                            <div class="stat-num">1600</div>
+                            <div class="stat-label">SAT Best Score</div>
+                        </div>
+                        <div class="stat-pill">
+                            <div class="stat-num">7.5</div>
+                            <div class="stat-label">IELTS Band</div>
+                        </div>
+                        <div class="stat-pill">
+                            <div class="stat-num">24</div>
+                            <div class="stat-label">Tests Done</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-stats">
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-navy"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                        <div class="qs-value">87%</div>
+                        <div class="qs-label">Avg Accuracy</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-teal"><i class="fa-regular fa-clock"></i></div>
+                        <div class="qs-value">142h</div>
+                        <div class="qs-label">Study Time</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-sat"><i class="fa-solid fa-pen"></i></div>
+                        <div class="qs-value">18</div>
+                        <div class="qs-label">SAT Tests</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-ielts"><i class="fa-solid fa-book"></i></div>
+                        <div class="qs-value">6</div>
+                        <div class="qs-label">IELTS Tests</div>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <div>
+                        <div class="featured-badge">⭐ Featured</div>
+                        <div class="featured-title">Digital SAT Official Full-Length Mock — 2026 Edition</div>
+                        <p class="featured-desc">Our most comprehensive Digital SAT simulation with adaptive difficulty, matching College Board's Bluebook format exactly.</p>
+                    </div>
+                    <div class="featured-right">
+                        <div class="featured-stat">
+                            <div class="featured-stat-num">2h 14m</div>
+                            <div class="featured-stat-label">Duration</div>
+                        </div>
+                        <div class="featured-stat">
+                            <div class="featured-stat-num">—</div>
+                            <div class="featured-stat-label">Questions</div>
+                        </div>
+                        <a class="btn-card btn-start" href="test.html?id=sat-featured"><i class="fa-solid fa-play"></i>Start Test</a>
+                    </div>
+                </div>
+
+                <div class="section-head">
+                    <h3 class="section-title">SAT Practice Exams</h3>
+                    <span class="section-count">6 tests available</span>
+                </div>
+
+                <!-- Cards below are rendered dynamically by sat-dashboard.js from
+                     persisted test state (localStorage), so progress/status always
+                     reflect real test-taking activity. -->
+                <div class="exam-grid"></div>
+
+            </main>
+
+            <footer class="dash-footer">
+                © 2026 <strong>TestPrep</strong> · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Help Center</a> · Made with ❤️ for SAT & IELTS learners
+            </footer>
+
+        </div>
+    </div>  
+<script type="module" src="firebase-config.js"></script>
+</body>
+
+</html>

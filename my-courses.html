@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — My Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- [UPDATED] Ẩn trang tới khi xác thực xong -->
+<body style="visibility:hidden" data-scripts="sat-questions-data.js,sat-dashboard.js,my-courses.js">
+    <div class="app-shell">
+        <div class="page-dashboard">
+
+            <!-- ============ HEADER ============ -->
+            <header class="dash-header">
+                <div class="header-inner">
+                    <a class="header-brand" href="index.html">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-book" style="color:#ffffff;"></i>
+                        </div>
+                        <div class="header-brand-name">Test<span>Prep</span></div>
+                    </a>
+
+                    <nav class="course-tabs">
+                        <a href="index.html" class="course-tab-label tab-sat-label is-active">📝 SAT Prep</a>
+                        <a href="ielts.html" class="course-tab-label tab-ielts-label">🌐 IELTS Prep</a>
+                    </nav>
+
+                    <div class="header-right">
+                        <div class="lang-wrapper">
+                            <div class="lang-toggle-label">
+                                <span class="lang-icon"><i class="fa-solid fa-language"></i></span> EN / VI
+                            </div>
+                            <div class="lang-dropdown">
+                                <a href="index.html" class="lang-option active">🇺🇸 English</a>
+                                <a href="#" class="lang-option">🇻🇳 Tiếng Việt</a>
+                            </div>
+                        </div>
+
+                        <div class="notif-btn">
+                            <div class="notif-dot"></div>
+                            <i class="fa-solid fa-bell" style="color:#0f172a;"></i>
+                        </div>
+
+                        <div class="user-menu">
+                            <div class="user-avatar" id="userAvatar">HCT</div>
+                            <div class="avatar-content">
+                                <a href="profile.html"><i class="fa-regular fa-user" style="margin-right:8px;"></i>Profile</a>
+                                <a href="settings.html"><i class="fa-solid fa-gear" style="margin-right:8px;"></i>Settings</a>
+                                <a href="my-courses.html"><i class="fa-solid fa-graduation-cap" style="margin-right:8px;"></i>My Courses</a>
+                                <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket" style="margin-right:8px;"></i>Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- ============ MAIN ============ -->
+            <main class="dash-main">
+
+                <div class="page-header-block">
+                    <h2 class="page-heading">Khóa học của tôi</h2>
+                    <p class="page-subheading">Tất cả các khóa học SAT và IELTS bạn đang tham gia</p>
+                </div>
+
+                <div class="quick-stats" id="courseStats">
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-navy"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="qs-value" id="totalCourses">0</div>
+                        <div class="qs-label">Tổng khóa học</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-teal"><i class="fa-solid fa-circle-check"></i></div>
+                        <div class="qs-value" id="completedCourses">0</div>
+                        <div class="qs-label">Đã hoàn thành</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-sat"><i class="fa-solid fa-pen"></i></div>
+                        <div class="qs-value" id="satCourses">0</div>
+                        <div class="qs-label">Bài thi SAT</div>
+                    </div>
+                    <div class="qs-card">
+                        <div class="qs-icon qs-icon-ielts"><i class="fa-solid fa-book"></i></div>
+                        <div class="qs-value" id="ieltsCourses">0</div>
+                        <div class="qs-label">Bài thi IELTS</div>
+                    </div>
+                </div>
+
+                <div class="section-head">
+                    <h3 class="section-title">Bài thi SAT của bạn</h3>
+                    <span class="section-count" id="satCount">0 bài thi</span>
+                </div>
+
+                <!-- Danh sách bài thi SAT sẽ được render bằng JavaScript -->
+                <div class="course-list" id="satCourseList" style="margin-bottom:36px;"></div>
+
+            </main>
+
+            <footer class="dash-footer">
+                © 2026 <strong>TestPrep</strong> · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Help Center</a> · Made with ❤️ for SAT & IELTS learners
+            </footer>
+
+        </div>
+    </div>
+
+    
+<script type="module" src="firebase-config.js"></script>
+</body>
+
+</html>

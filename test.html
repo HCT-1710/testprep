@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPrep — Taking Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- [UPDATED] Ẩn trang tới khi xác thực xong -->
+<body style="visibility:hidden" data-scripts="sat-questions-data.js,sat-dashboard.js,test-data.js,test-engine.js">
+    <div class="app-shell">
+        <div class="test-page">
+
+            <header class="test-header">
+                <div class="test-header-inner">
+                    <div class="test-title-wrap">
+                        <a href="index.html" class="test-exit" id="exitBtn"><i class="fa-solid fa-arrow-left"></i> Exit</a>
+                        <div class="test-title" id="testTitle">Loading test…</div>
+                    </div>
+                    <div class="test-timer" id="testTimer">
+                        <i class="fa-regular fa-clock"></i> <span id="timerText">--:--</span>
+                    </div>
+                </div>
+                <div class="test-progress-bar">
+                    <div class="test-progress-fill" id="testProgressFill" style="width:0%"></div>
+                </div>
+            </header>
+
+            <main class="test-main">
+
+                <aside class="question-palette">
+                    <div class="palette-title">Questions</div>
+                    <div class="palette-grid" id="questionPalette"></div>
+                    <div class="palette-legend">
+                        <div class="palette-legend-item"><span class="legend-swatch current"></span> Current</div>
+                        <div class="palette-legend-item"><span class="legend-swatch answered"></span> Answered</div>
+                        <div class="palette-legend-item"><span class="legend-swatch flagged"></span> Flagged for review</div>
+                    </div>
+                </aside>
+
+                <section class="question-panel">
+                    <div class="question-meta">
+                        <span class="question-number" id="questionNumber">Question 1 of —</span>
+                        <button class="flag-btn" id="flagBtn"><i class="fa-regular fa-flag"></i> Flag for review</button>
+                    </div>
+
+                    <div class="question-text" id="questionText">Loading question…</div>
+                    <div class="options-list" id="optionsList"></div>
+
+                    <div class="question-nav-buttons">
+                        <button class="btn-outline test-nav-btn" id="prevBtn"><i class="fa-solid fa-chevron-left"></i> Previous</button>
+                        <div style="display:flex; gap:12px;">
+                            <button class="btn-card btn-submit test-nav-btn" id="submitBtn"><i class="fa-solid fa-flag-checkered"></i> Submit Test</button>
+                            <button class="btn-card btn-start test-nav-btn" id="nextBtn">Next <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+<script type="module" src="firebase-config.js"></script>
+</body>
+</html>
